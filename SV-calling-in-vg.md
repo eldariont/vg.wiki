@@ -1,14 +1,8 @@
-## vg genotype
+## `vg genotype`
 
 Parameter parsing and genotyper method: https://github.com/vgteam/vg/blob/master/src/subcommand/genotype_main.cpp
 
 genotype_svs and variant_recall methods: https://github.com/vgteam/vg/blob/master/src/variant_recall.cpp
-
-
-### genotype_svs
-`vg genotype -z -G gamfi -r rstr`
-
-Not finished?!
 
 ### variant_recall
 `vg genotype -V vars -F lin_ref -I insertions`
@@ -25,3 +19,14 @@ Use graph and reads to:
 - Compute affinities of each read for each proposed path through a snarl
 - Compute diploid genotypes for each snarl
 - Output as vcf or as native format
+
+### genotype_svs
+`vg genotype -z -G gamfi -r rstr`
+
+Not finished?!
+
+## `vg call`
+
+Parameter parsing and main method: https://github.com/vgteam/vg/blob/master/src/subcommand/call_main.cpp
+
+Support caller: https://github.com/vgteam/vg/blob/master/src/support_caller.cpp
