@@ -30,3 +30,7 @@ Not finished?!
 Parameter parsing and main method: https://github.com/vgteam/vg/blob/master/src/subcommand/call_main.cpp
 
 Support caller: https://github.com/vgteam/vg/blob/master/src/support_caller.cpp
+
+## `vg srpe`
+
+Parameter parsing and main method: https://github.com/vgteam/vg/blob/master/src/subcommand/srpe_main.cpp
